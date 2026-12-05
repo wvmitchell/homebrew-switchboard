@@ -4,8 +4,8 @@
 class Switchboard < Formula
   desc "Keyboard-only tmux switcher/creator for git-worktree workspaces"
   homepage "https://github.com/wvmitchell/switchboard"
-  url "https://github.com/wvmitchell/switchboard/archive/refs/tags/v0.86.1.tar.gz"
-  sha256 "0d5eb3f1238b15d7a906a56308c4457970952a229978347d8f37b7f33451427c"
+  url "https://github.com/wvmitchell/switchboard/archive/refs/tags/v0.86.2.tar.gz"
+  sha256 "288e0c58ee87cc9e42962df2df639a7325cce4b6c7b981967278630f3419fdab"
   license "MIT"
   head "https://github.com/wvmitchell/switchboard.git", branch: "main"
 
